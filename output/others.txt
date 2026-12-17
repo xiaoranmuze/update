@@ -2,10 +2,10 @@
 
 
 ◆◆◆　https://raw.githubusercontent.com/kakaxi-1/IPTV/refs/heads/main/iptv.txt
-2026-12-17 16:41:31,http://kakaxi.indevs.in/LOGO/Disclaimer.mp4
+2026-12-18 00:46:24,http://kakaxi.indevs.in/LOGO/Disclaimer.mp4
 卫生健康,http://124.235.218.154:8800/rtp/239.37.0.229:5540
-淘,http://1.203.174.137:8180/rtp/225.1.8.211:8002
 淘,http://114.254.90.217:4022/rtp/239.3.1.249:8001
+淘,http://1.203.174.137:8180/rtp/225.1.8.211:8002
 淘,http://124.64.217.222:8686/rtp/239.3.1.249:8001
 淘,http://106.120.39.53:4022/rtp/225.1.8.211:8002
 淘,http://123.118.61.80:8686/rtp/239.3.1.249:8001
@@ -19,17 +19,17 @@
 睛彩广场舞,http://123.118.61.80:8686/rtp/239.3.1.128:8001
 先锋乒羽,http://106.57.0.156:55555/rtp/239.200.201.33:4120
 先锋乒羽,http://106.59.3.189:55555/rtp/239.200.201.33:4120
-华数,http://1.203.174.137:8180/rtp/225.1.8.80:2000
 华数,http://114.254.90.217:4022/rtp/239.3.1.236:2000
+华数,http://1.203.174.137:8180/rtp/225.1.8.80:2000
 华数,http://124.64.217.222:8686/rtp/239.3.1.236:2000
 华数,http://106.120.39.53:4022/rtp/225.1.8.80:2000
 华数,http://123.118.61.80:8686/rtp/239.3.1.236:2000
-华数动作影院,http://1.203.174.137:8180/rtp/225.1.8.252:4120
 华数动作影院,http://114.254.90.217:4022/rtp/239.3.1.92:4120
+华数动作影院,http://1.203.174.137:8180/rtp/225.1.8.252:4120
 华数动作影院,http://223.198.227.80:4000/rtp/239.253.64.220:5140
 华数动作影院,http://124.64.217.222:8686/rtp/239.3.1.92:4120
-华数动作影院,http://106.120.39.53:4022/rtp/225.1.8.252:4120
 华数动作影院,http://112.66.98.40:4022/rtp/239.253.64.220:5140
+华数动作影院,http://106.120.39.53:4022/rtp/225.1.8.252:4120
 华数动作影院,http://123.118.61.80:8686/rtp/239.3.1.92:4120
 
 
@@ -1200,16 +1200,16 @@ Astr剧集,http://php.jdshipin.com:8880/TVOD/iptv.php?id=aod
 
 
 ◆◆◆　https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
-新闻,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=2cef4960b5772a2085c5b3a9471581a2&wsTime=1797537801
-都市,http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=10f98d7e3b14dc043ff15550e01b0c60&wsTime=1797537801
-民生,http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=7e4dfcfe6f4ae5083f0f22272567dc3c&wsTime=1797537801
-法治,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=e9cfae859d99cc1adece03752f232fd4&wsTime=1797537801
-公共,http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=666313208afdc00f0f1f17e92cba3f1b&wsTime=1797537801
-河南乡村,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=ac896c32bc9e8f7315917c79a2283a56&wsTime=1797537801
-电视剧,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=a8f64caead1c46e59c205beed970cb29&wsTime=1797537801
-武术,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=f2c48e326734b09f5399c93011253dfa&wsTime=1797537801
-国学,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=1cbd80465757ccdf34c70aff315b1e14&wsTime=1797537801
-欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=192ef24e54f3dc3aa67bbd1c94d053df&wsTime=1797537801
+新闻,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=91f092a0f53bd05cc8bfb9e42806267c&wsTime=1797541414
+都市,http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=fe36aae8be08afc7ed2d313b1a3ce119&wsTime=1797541414
+民生,http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=81c0d9ff8c1282a092c87f24d56696a1&wsTime=1797541414
+法治,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=11bef95e321202f8c5513bcf0028b1f9&wsTime=1797541414
+公共,http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=46640674e0640863890b7d1fc16a5e99&wsTime=1797541414
+河南乡村,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=730cc8ad19d924ea4966b8f6b38f2355&wsTime=1797541414
+电视剧,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=471c0374b8816be0eb8e19d1ccf35fa8&wsTime=1797541414
+武术,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=c1e50c669520882e6baafe56ae83d38d&wsTime=1797541414
+国学,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=c17934f8023e8d46887e990f587b4f2d&wsTime=1797541414
+欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=94755df92407a02aa7751addc16aaa1f&wsTime=1797541414
 北京卫视超,http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 中国农林卫视,http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zgnlws/50/20250804/index.m3u8?msisdn=202612180002451e8b92b1f61d4028921466703dd46ef8&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261218000245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=218.28.233.106&SecurityKey=20261218000245&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bc6648db9f846c75aa3dceb6c612e201
 上视新闻综合,http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/xinwenzonghehd/600/index.m3u8?msisdn=2026121800024642589007b3a543369138b50b76c5b7c0&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261218000246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=218.28.233.106&SecurityKey=20261218000246&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e78b9f85fe78a3e9855e2dbaa1494959
